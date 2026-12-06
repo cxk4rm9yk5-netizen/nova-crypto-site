@@ -10,3 +10,21 @@
 .wallet-connect-strip strong,.wallet-connect-strip small{display:block}.wallet-connect-strip strong{font-size:12px}.wallet-connect-strip small{font-size:10px;color:#85849a;margin-top:5px}
 .wallet-live-balance{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff0b;margin-top:22px;padding-top:16px;color:#89889e;font-size:10px}.wallet-live-balance strong{font:600 16px 'Space Grotesk';color:#f5f3ff}
 @media(max-width:520px){.wallet-connect-strip{align-items:flex-start;flex-direction:column}.wallet-connect-strip .btn{width:100%}}
+
+/* Earn dashboard */
+.earn-intro{max-width:760px;color:#9291a7;font-size:12px;line-height:1.8;margin:0 0 18px}
+.earn-method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.earn-method{display:flex;flex-direction:column;min-width:0;padding:21px;border:1px solid #302d47;border-radius:15px;background:linear-gradient(145deg,#171624,#12121c)}
+.earn-method-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.earn-method-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#9b8cff18;color:#b7aaff;font-size:19px}
+.earn-method h3{font:600 17px 'Space Grotesk';margin:19px 0 9px}
+.earn-method p{min-height:88px;color:#9291a7;font-size:11px;line-height:1.8;margin:0}
+.earn-method-foot{display:flex;flex-direction:column;gap:5px;padding:14px 0;margin-top:12px;border-top:1px solid #ffffff0c;color:#77768d;font-size:10px}
+.earn-method-foot strong{font-size:11px;color:#c7c4d8;font-weight:600}
+.earn-action{display:flex;align-items:center;justify-content:center;width:100%;margin-top:auto;padding:11px 12px;border:1px solid #ffffff10;border-radius:9px;background:#ffffff07;color:#77768d;font-size:10px;font-weight:600;text-align:center;text-decoration:none}
+.earn-action:disabled{cursor:not-allowed;opacity:1}
+.earn-action-link{color:#c1b7ff;background:#8d7aff18;border-color:#8d7aff30}
+.earn-info-strip{display:flex;align-items:flex-start;gap:11px;margin-top:16px;padding:14px 16px;border:1px solid #302d47;border-radius:12px;background:#9b8cff08}
+.earn-info-mark{display:grid;place-items:center;flex:0 0 20px;height:20px;border-radius:50%;background:#9b8cff20;color:#b9adff;font-size:11px;font-weight:700}
+.earn-info-strip p{margin:0;color:#85849a;font-size:10px;line-height:1.8}
+@media(max-width:1000px){.earn-method-grid{grid-template-columns:1fr}.earn-method p{min-height:0}.earn-method-foot{margin-top:15px}}
